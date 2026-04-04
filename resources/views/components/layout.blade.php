@@ -22,7 +22,7 @@
                 <ul class="navbar-nav me-auto mb-2 mb-lg-0">
                     <li><a class="nav-link" href="/chi-siamo">chi siamo</a>
                     </li>
-                    <li><a class="nav-link" href="/articoli">articoli </a>
+                    <li><a class="nav-link" href="/viaggi">viaggi </a>
                     </li>
                     <li><a class="nav-link" href="/servizi">servizi</a>
                     </li>
@@ -32,6 +32,7 @@
                     <button class="btn btn-outline-success" type="submit">Search</button>
                 </form>
             </div>
+        </div>
         </div>
     </nav>
     {{ $slot }}
