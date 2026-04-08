@@ -45,6 +45,7 @@
             veritatis ratione eos nobis?</p>
     </div>
     >
+    <div class="d-flex gap-3 justify-content-center">
                @foreach ($viaggi as $viaggio)
                <x-cardlayout
                     titolo="{{ $viaggio['titolo'] }}" 
@@ -53,7 +54,7 @@
                     prezzo="{{ $viaggio['prezzo'] }}" slug="{{ $viaggio['slug'] }}"
               />
             @endforeach
-    
+    </div>
 </x-layout>
 <p class="text-white">Lorem ipsum dolor sit amet consectetur adipisicing elit. Porro, aliquam odit sint quidem rerum,
     deserunt consequatur

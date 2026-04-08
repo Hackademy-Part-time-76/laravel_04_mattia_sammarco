@@ -78,6 +78,32 @@ class ViaggiController extends Controller
         if ($viaggio === null) {
             abort(404);
         }
-         return view('viaggi', ['viaggi' => $viaggi]);
+        return view('viaggi', ['viaggi' => $viaggi]);
+    }
+    public function contact()
+    {
+        return view('contatti');
+    }
+    public function send(Request $request)
+
+    {
+        $request->validate([
+            "firstname" => ['string', 'min:3', 'max:50'],
+            "lastname" => ['string', 'min:3', 'max:50'],
+            "email" => ['email'],
+            "body"  => ['min:10'],
+            "telefono" => ['numeric', 'min:6'],
+        ]);
+
+        $data = [
+            "firstname" => strtolower($request->input('firstname')),
+            "lastname" => strtolower($request->input('lastname')), 
+            "email" => $request->input('email'),
+            "body" => $request->input('body'),
+            "telefono" => $request->input('telefono'),
+        ];
+
+
+        dd($data);
     }
 }
